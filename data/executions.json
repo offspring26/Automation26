@@ -686,5 +686,13 @@
     "actual_time_utc": "2026-11-29T11:49:03.133323+00:00",
     "scheduled_time_utc": "2026-11-29T03:14:00+00:00",
     "delay_seconds": 30903
+  },
+  {
+    "run_id": "46428301360",
+    "run_attempt": "1",
+    "trigger": "schedule",
+    "actual_time_utc": "2026-11-30T13:25:55.817465+00:00",
+    "scheduled_time_utc": "2026-11-30T03:14:00+00:00",
+    "delay_seconds": 36716
   }
 ]
